@@ -47,9 +47,6 @@
 | **[WhatsApp Web Automation Bot](https://github.com/skakshay007/whatsapp-web-automation-bot)** | `Python` `Playwright` | Persistent-session WhatsApp Web automation engine with dry-run safety mode and modular auto-reply rules. |
 | **[Discord Active Dev Bot](https://github.com/skakshay007/discord-active-dev-bot)** | `Node.js` `Discord API v10` | Zero-dependency Discord Gateway v10 WebSocket & `/ping` slash command bot CLI. |
 | **[XYZ Doctor Channelling System](https://github.com/skakshay007/xyz-doctor-channelling-system)** | `Java 17` `DSA` | Command-line medical appointment scheduling system demonstrating custom Data Structures & Algorithms. |
-| **[KickBlast Judo Management](https://github.com/skakshay007/kickblast-judo-management-system)** | `C#` `WinForms` `SQL Server` | Athlete registration, weight category verification, competition entry, and automated monthly fee calculator. |
-| **[FoodHub Management System](https://github.com/skakshay007/foodhub-management-system)** | `C#` `WinForms` `MSSQL` | Multi-table relational restaurant, inventory ingredients, HR, and delivery fleet dispatch management app. |
-| **[Student Registration System](https://github.com/skakshay007/student-registration-system)** | `C#` `WinForms` `SQL Server` | Skills International student enrollment CRUD desktop application. |
 
 ---
 
