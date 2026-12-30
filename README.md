@@ -10,8 +10,8 @@
     <a href="mailto:kamalakshayan2006@gmail.com">
       <img src="https://img.shields.io/badge/Email-kamalakshayan2006%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://github.com/skakshay007/akshay-3d-portfolio">
-      <img src="https://img.shields.io/badge/3D%20Portfolio-Liquid%20Glass%20UI-111827?style=for-the-badge&logo=threedotjs&logoColor=C084FC" alt="3D Portfolio" />
+    <a href="https://github.com/skakshay007/velox-automotive">
+      <img src="https://img.shields.io/badge/3D%20WebGL-VELOX%20Showcase-111827?style=for-the-badge&logo=nextdotjs&logoColor=C084FC" alt="VELOX 3D Showcase" />
     </a>
     <a href="https://marabu-chuvadi.page.gd">
       <img src="https://img.shields.io/badge/Live%20Archive-Marabu%20Chuvadi-9E2A2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Marabu Chuvadi Live" />
@@ -108,9 +108,9 @@ I am a **Software Developer** and **Higher National Diploma (HND) in Software En
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>✨ <a href="https://github.com/skakshay007/akshay-3d-portfolio">3D Purple Liquid Glass Portfolio</a></h4>
-      <p><b>React · Three.js (R3F) · TypeScript · GSAP · Lenis</b></p>
-      <p>Interactive 3D developer showcase engineered with real-time WebGL liquid glass sculptures, specular frosted-glass refraction cards, cursor-tracked 3D tilt physics, and smooth inertial scrolling.</p>
+      <h4>🏎️ <a href="https://github.com/skakshay007/velox-automotive">VELOX — Interactive Automotive Showcase</a></h4>
+      <p><b>Next.js 14 · TypeScript · GSAP ScrollTrigger · WebGL Shaders</b></p>
+      <p>High-frame-rate scroll-scrubbed HTML5 <code>&lt;canvas&gt;</code> frame-sequence engine and real-time WebGL shader landing hub showcasing supercar, hypercar, and superbike engineering flagships.</p>
     </td>
     <td width="50%" valign="top">
       <h4>🎯 <a href="https://github.com/skakshay007/atspro-ai-resume-analyzer">ATSPro — AI Resume Match Analyzer</a></h4>
@@ -126,7 +126,6 @@ I am a **Software Developer** and **Higher National Diploma (HND) in Software En
 
 | Repository | Domain & Stack | Engineering Summary |
 | :--- | :--- | :--- |
-| **[velox-automotive](https://github.com/skakshay007/velox-automotive)** | `Next.js 14` `TypeScript` `GSAP` `WebGL` | Scroll-scrubbed HTML5 `<canvas>` sequence & shader showcase for supercar, hypercar & superbike flagships. |
 | **[appnexa-website](https://github.com/skakshay007/appnexa-website)** | `React 18` `TypeScript` `Vite` `Tailwind` | Independent software & APK distribution platform dynamically synced with live GitHub Releases & changelogs. |
 | **[marabu-chuvadi-digital-library](https://github.com/skakshay007/marabu-chuvadi-digital-library)** | `JavaScript` `HTML5` `CSS3` `IndexedDB` | **[Live Site ↗](https://marabu-chuvadi.page.gd)** · Bilingual (`தமிழ்` / `EN`) heritage digital library, multi-theme book reader & curation studio. |
 | **[personal-ai-assistant-backend](https://github.com/skakshay007/personal-ai-assistant-backend)** | `Python 3.12` `FastAPI` `pgvector` `Docker` | Async SQLAlchemy 2.0 & PostgreSQL 16 vector-ready API foundation with Alembic migrations, JWT refresh tokens & Nginx. |
