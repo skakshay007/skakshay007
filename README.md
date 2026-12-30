@@ -1,57 +1,142 @@
 <div align="center">
+  <img src="./assets/hero-banner.svg" alt="Kamalanathan Akshayan — Full-Stack & Android Software Developer" width="100%" />
 
-# Hi there, I'm Kamalanathan Akshayan 👋
+  <br />
 
-### Android & Full-Stack Software Developer · Batticaloa, Sri Lanka 🇱🇰
-
-*Building sleek native Android utilities, interactive 3D web experiences, AI-powered developer tools, and full-stack applications.*
-
-[![GitHub followers](https://img.shields.io/github/followers/skakshay007?style=for-the-badge&logo=github&color=764BA2)](https://github.com/skakshay007)
-[![Location](https://img.shields.io/badge/Batticaloa-Sri%20Lanka-667EEA?style=for-the-badge)](https://github.com/skakshay007)
-
+  <p>
+    <a href="https://www.linkedin.com/in/kamalanathan-akshayan-270000372/">
+      <img src="https://img.shields.io/badge/LinkedIn-Kamalanathan%20Akshayan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:kamalakshayan2006@gmail.com">
+      <img src="https://img.shields.io/badge/Email-kamalakshayan2006%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/skakshay007/akshay-3d-portfolio">
+      <img src="https://img.shields.io/badge/3D%20Portfolio-Liquid%20Glass%20UI-111827?style=for-the-badge&logo=threedotjs&logoColor=C084FC" alt="3D Portfolio" />
+    </a>
+    <a href="https://marabu-chuvadi.page.gd">
+      <img src="https://img.shields.io/badge/Live%20Archive-Marabu%20Chuvadi-9E2A2B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Marabu Chuvadi Live" />
+    </a>
+  </p>
 </div>
 
 ---
 
-## 🚀 Tech Stack & Tools
+### ⚡ Engineering Profile
 
-- **Mobile Development:** Kotlin, Jetpack Compose, Android SDK, MediaSession & TileService APIs, Gradle
-- **Frontend & 3D Web:** React 18, Next.js 14, TypeScript, Tailwind CSS, Three.js (`React Three Fiber`), GSAP, Framer Motion, WebGL Shaders, HTML5, CSS3
-- **Backend & AI / Automation:** Python, FastAPI, SQLAlchemy, PostgreSQL (`pgvector`), Node.js, Model Context Protocol (MCP), Gemini API, Playwright, PHP 8
-- **Desktop & Systems:** C# (.NET Windows Forms), Java 17, Microsoft SQL Server, MySQL, SQLite, Docker, Git & GitHub Actions
+I am a **Software Developer** and **Higher National Diploma (HND) in Software Engineering** candidate at **ESOFT Metro Campus (Sri Lanka)**, focused on shipping high-craft software across mobile, web, and AI ecosystems:
+
+- **Design-Driven Engineering:** Crafting responsive, high-frame-rate interfaces combining **React / Next.js**, **Three.js WebGL**, **GSAP**, and **iOS-inspired Liquid Glass** aesthetics.
+- **System-Level Mobile & Desktop:** Building native **Android (Kotlin / Jetpack Compose)** utilities and local **Windows 11 MCP servers** with reliable background execution and strict security boundaries.
+- **Applied AI & Backend Architecture:** Engineering **Google Gemini API** analyzers, **Model Context Protocol (MCP)** tool servers (115+ tools), and containerized **FastAPI + PostgreSQL (`pgvector`)** backends.
+
+<div align="center">
+  <img src="./assets/architecture-pillars.svg" alt="Core Engineering Pillars" width="100%" />
+</div>
 
 ---
 
-## 🌟 Featured Projects
+### 🛠️ Technical Stack
 
-### 📱 Mobile & AI / Developer Tooling
-| Project | Tech Stack | Highlights |
-| :--- | :--- | :--- |
-| **[Universal Music Sleep Timer](https://github.com/skakshay007/Universal-Music-Sleep-Timer)** | `Kotlin` `Jetpack Compose` `Android` | Native iOS Liquid Glass UI sleep timer supporting Spotify, YouTube Music & VLC with Quick Settings Tile, volume fade-out, Shake-to-Extend & DND automation. |
-| **[Windows Laptop Control MCP](https://github.com/skakshay007/windows-laptop-control-mcp)** | `TypeScript` `MCP SDK` `Playwright` `SQLite` | Local Windows 11 Model Context Protocol server exposing 115 authorized automation, UI control, OCR, and academic research tools (125 passing tests). |
-| **[ATSPro — AI Resume Analyzer](https://github.com/skakshay007/atspro-ai-resume-analyzer)** | `React` `TypeScript` `Gemini API` `Bun` | AI-powered Resume & Job Description ATS Match Analyzer delivering keyword gap analysis and actionable resume scoring. |
-| **[Personal AI Assistant Backend](https://github.com/skakshay007/personal-ai-assistant-backend)** | `Python` `FastAPI` `pgvector` `Docker` | Async FastAPI & PostgreSQL 16 (`pgvector`) backend foundation for a mobile Personal AI Assistant with Alembic migrations & Nginx. |
+<table>
+  <tr>
+    <td width="24%"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Kotlin-0D1117?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Java%2017-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java 17" />
+      <img src="https://img.shields.io/badge/C%23-0D1117?style=flat-square&logo=dotnet&logoColor=512BD4" alt="C#" />
+      <img src="https://img.shields.io/badge/PHP%208-0D1117?style=flat-square&logo=php&logoColor=777BB4" alt="PHP 8" />
+      <img src="https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="SQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend &amp; 3D Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/React%2019-0D1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js%2014-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Three.js%20%2F%20R3F-0D1117?style=flat-square&logo=threedotjs&logoColor=C084FC" alt="Three.js" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/GSAP-0D1117?style=flat-square&logo=greensock&logoColor=88CE02" alt="GSAP" />
+      <img src="https://img.shields.io/badge/Framer%20Motion-0D1117?style=flat-square&logo=framer&logoColor=0055FF" alt="Framer Motion" />
+      <img src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile, AI &amp; Backend</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+      <img src="https://img.shields.io/badge/Android%20SDK-0D1117?style=flat-square&logo=android&logoColor=3DDC84" alt="Android SDK" />
+      <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+      <img src="https://img.shields.io/badge/MCP%20SDK-0D1117?style=flat-square&logo=anthropic&logoColor=C084FC" alt="MCP SDK" />
+      <img src="https://img.shields.io/badge/Google%20Gemini-0D1117?style=flat-square&logo=googlegemini&logoColor=8E75B2" alt="Gemini API" />
+      <img src="https://img.shields.io/badge/Playwright-0D1117?style=flat-square&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data, Cloud &amp; Tooling</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL%20%2B%20pgvector-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+      <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
+    </td>
+  </tr>
+</table>
 
-### 🌐 Web Applications & Interactive 3D Experiences
-| Project | Tech Stack | Highlights |
-| :--- | :--- | :--- |
-| **[3D Liquid Glass Portfolio](https://github.com/skakshay007/akshay-3d-portfolio)** | `React` `Three.js` `TypeScript` `GSAP` | Futuristic interactive 3D personal developer portfolio featuring Apple-inspired Purple Liquid Glass UI and WebGL sculptures. |
-| **[AppNexa Distribution Platform](https://github.com/skakshay007/appnexa-website)** | `React` `TypeScript` `Tailwind CSS` `Vite` | Independent software & APK distribution platform synchronizing live releases, version tags, and changelogs from GitHub Releases. |
-| **[VELOX Automotive](https://github.com/skakshay007/velox-automotive)** | `Next.js 14` `TypeScript` `GSAP` `Shaders` | High-frame-rate scroll-driven supercar, hypercar & superbike showcase using HTML5 canvas sequences and WebGL shaders. |
-| **[Marabu Chuvadi (மரபுச் சுவடி)](https://github.com/skakshay007/marabu-chuvadi-digital-library)** | `JavaScript` `HTML5` `CSS3` `IndexedDB` | Bilingual (Tamil & English) digital heritage book library, manuscript reader, and client-side curation studio. |
-| **[Velvet Vogue E-Commerce](https://github.com/skakshay007/velvet-vogue-ecommerce)** | `PHP 8` `MySQL` `JavaScript` `CSS3` | Full-stack Sri Lankan fashion e-commerce store (LKR) with customer storefront, cart/checkout, and live admin dashboard. |
+---
 
-### 🤖 Bots & Desktop / Academic Engineering Systems
-| Project | Tech Stack | Highlights |
+### 🌟 Flagship Engineering Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 <a href="https://github.com/skakshay007/Universal-Music-Sleep-Timer">Universal Music Sleep Timer</a></h4>
+      <p><b>Native Android · Kotlin · Jetpack Compose · CI/CD</b></p>
+      <p>System-wide sleep timer for Spotify, YouTube Music, Apple Music &amp; VLC featuring an iOS Midnight Aurora Liquid Glass UI, Quick Settings Tile, smooth volume fade-out, Shake-to-Extend (+5m), End-of-Track detection, and Doze-safe AlarmManager persistence.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/skakshay007/windows-laptop-control-mcp">Windows Laptop Control MCP Server</a></h4>
+      <p><b>TypeScript · MCP SDK v2 · Playwright · SQLite FTS</b></p>
+      <p>Authorized Windows 11 STDIO Model Context Protocol server exposing <b>115 tools</b> backed by <b>125 automated tests</b> — integrating UI Automation, headless Chromium, scanned-page OCR, SQLite LSA/FTS search, and structured document generation.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>✨ <a href="https://github.com/skakshay007/akshay-3d-portfolio">3D Purple Liquid Glass Portfolio</a></h4>
+      <p><b>React · Three.js (R3F) · TypeScript · GSAP · Lenis</b></p>
+      <p>Interactive 3D developer showcase engineered with real-time WebGL liquid glass sculptures, specular frosted-glass refraction cards, cursor-tracked 3D tilt physics, and smooth inertial scrolling.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎯 <a href="https://github.com/skakshay007/atspro-ai-resume-analyzer">ATSPro — AI Resume Match Analyzer</a></h4>
+      <p><b>React 19 · TypeScript · Express · Google Gemini API</b></p>
+      <p>Full-stack resume intelligence tool extracting PDF content via <code>unpdf</code> and leveraging server-side Gemini reasoning to produce ATS match scores, skill-gap breakdowns, and quantified bullet rewrites.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📂 Complete Open-Source Portfolio
+
+| Repository | Domain & Stack | Engineering Summary |
 | :--- | :--- | :--- |
-| **[WhatsApp Web Automation Bot](https://github.com/skakshay007/whatsapp-web-automation-bot)** | `Python` `Playwright` | Persistent-session WhatsApp Web automation engine with dry-run safety mode and modular auto-reply rules. |
-| **[Discord Active Dev Bot](https://github.com/skakshay007/discord-active-dev-bot)** | `Node.js` `Discord API v10` | Zero-dependency Discord Gateway v10 WebSocket & `/ping` slash command bot CLI. |
-| **[XYZ Doctor Channelling System](https://github.com/skakshay007/xyz-doctor-channelling-system)** | `Java 17` `DSA` | Command-line medical appointment scheduling system demonstrating custom Data Structures & Algorithms. |
+| **[velox-automotive](https://github.com/skakshay007/velox-automotive)** | `Next.js 14` `TypeScript` `GSAP` `WebGL` | Scroll-scrubbed HTML5 `<canvas>` sequence & shader showcase for supercar, hypercar & superbike flagships. |
+| **[appnexa-website](https://github.com/skakshay007/appnexa-website)** | `React 18` `TypeScript` `Vite` `Tailwind` | Independent software & APK distribution platform dynamically synced with live GitHub Releases & changelogs. |
+| **[marabu-chuvadi-digital-library](https://github.com/skakshay007/marabu-chuvadi-digital-library)** | `JavaScript` `HTML5` `CSS3` `IndexedDB` | **[Live Site ↗](https://marabu-chuvadi.page.gd)** · Bilingual (`தமிழ்` / `EN`) heritage digital library, multi-theme book reader & curation studio. |
+| **[personal-ai-assistant-backend](https://github.com/skakshay007/personal-ai-assistant-backend)** | `Python 3.12` `FastAPI` `pgvector` `Docker` | Async SQLAlchemy 2.0 & PostgreSQL 16 vector-ready API foundation with Alembic migrations, JWT refresh tokens & Nginx. |
+| **[velvet-vogue-ecommerce](https://github.com/skakshay007/velvet-vogue-ecommerce)** | `PHP 8` `MySQL` `PDO` `JavaScript` | Full-stack fashion e-commerce platform (LKR) featuring storefront catalog, cart/checkout, and live admin analytics. |
+| **[whatsapp-web-automation-bot](https://github.com/skakshay007/whatsapp-web-automation-bot)** | `Python` `Playwright` | Persistent-session WhatsApp Web automation engine with dry-run safety defaults and modular intent replies. |
+| **[discord-active-dev-bot](https://github.com/skakshay007/discord-active-dev-bot)** | `Node.js` `Discord Gateway v10` | Zero-dependency native WebSocket & REST v10 CLI registering and serving `/ping` slash command interactions. |
+| **[xyz-doctor-channelling-system](https://github.com/skakshay007/xyz-doctor-channelling-system)** | `Java 17` `Custom DSA` | Medical appointment scheduling CLI implementing custom Queue, Stack, Sorting, and Shortest-Path algorithms. |
 
 ---
 
 <div align="center">
-
-⭐️ *Feel free to explore my repositories and reach out for collaborations!*
-
+  <sub>Designed &amp; Engineered by <b>Kamalanathan Akshayan</b> · Batticaloa, Sri Lanka · <a href="https://www.linkedin.com/in/kamalanathan-akshayan-270000372/">Connect on LinkedIn ↗</a></sub>
 </div>

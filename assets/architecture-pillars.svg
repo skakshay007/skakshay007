@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F0C1D"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="borderPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="borderBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="borderEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Full-Stack & 3D Web -->
+  <g transform="translate(0, 4)">
+    <rect x="0" y="0" width="384" height="168" rx="14" fill="url(#cardBg)" stroke="url(#borderPurple)" stroke-width="1.2"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#C084FC">01 // FULL-STACK &amp; 3D WEB</text>
+    <text x="24" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Interactive Web Platforms</text>
+    <text x="24" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">High-frame-rate React, Next.js 14 &amp; Three.js</text>
+    <text x="24" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">interfaces, WebGL shaders, GSAP motion &amp;</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">production e-commerce / distribution apps.</text>
+  </g>
+
+  <!-- Card 2: Native Android -->
+  <g transform="translate(408, 4)">
+    <rect x="0" y="0" width="384" height="168" rx="14" fill="url(#cardBg)" stroke="url(#borderBlue)" stroke-width="1.2"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#38BDF8">02 // NATIVE ANDROID</text>
+    <text x="24" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Kotlin &amp; Jetpack Compose</text>
+    <text x="24" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">System-integrated Android utilities using</text>
+    <text x="24" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">MediaSession, Quick Settings TileService,</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">AlarmManager, DataStore &amp; Liquid Glass UI.</text>
+  </g>
+
+  <!-- Card 3: AI & Agentic Tooling -->
+  <g transform="translate(816, 4)">
+    <rect x="0" y="0" width="384" height="168" rx="14" fill="url(#cardBg)" stroke="url(#borderEmerald)" stroke-width="1.2"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#34D399">03 // AI &amp; DEVELOPER TOOLING</text>
+    <text x="24" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">MCP Servers &amp; Async APIs</text>
+    <text x="24" y="92" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">Model Context Protocol (MCP) automation,</text>
+    <text x="24" y="112" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">Google Gemini workflows, FastAPI + pgvector</text>
+    <text x="24" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">backends &amp; Playwright browser agents.</text>
+  </g>
+</svg>
