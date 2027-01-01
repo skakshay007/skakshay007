@@ -41,6 +41,7 @@ I am a **Software Developer** and **Higher National Diploma (HND) in Software En
   <tr>
     <td width="24%"><b>Languages</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Rust-0D1117?style=flat-square&logo=rust&logoColor=F74C00" alt="Rust" />
       <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
       <img src="https://img.shields.io/badge/Kotlin-0D1117?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
       <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
@@ -66,6 +67,7 @@ I am a **Software Developer** and **Higher National Diploma (HND) in Software En
   <tr>
     <td><b>Mobile, AI &amp; Backend</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Tauri%20v2-0D1117?style=flat-square&logo=tauri&logoColor=24C8DB" alt="Tauri v2" />
       <img src="https://img.shields.io/badge/Jetpack%20Compose-0D1117?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
       <img src="https://img.shields.io/badge/Android%20SDK-0D1117?style=flat-square&logo=android&logoColor=3DDC84" alt="Android SDK" />
       <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
@@ -126,6 +128,7 @@ I am a **Software Developer** and **Higher National Diploma (HND) in Software En
 
 | Repository | Domain & Stack | Engineering Summary |
 | :--- | :--- | :--- |
+| **[aurabar](https://github.com/skakshay007/aurabar)** | `Rust` `Tauri v2` `React 19` `TypeScript` | Ultra-light movable Windows 11 HUD featuring live DWM FPS, NVIDIA NVML GPU telemetry, WinRT media controls, localhost port killer & QR clipboard vault. |
 | **[appnexa-website](https://github.com/skakshay007/appnexa-website)** | `React 18` `TypeScript` `Vite` `Tailwind` | Independent software & APK distribution platform dynamically synced with live GitHub Releases & changelogs. |
 | **[marabu-chuvadi-digital-library](https://github.com/skakshay007/marabu-chuvadi-digital-library)** | `JavaScript` `HTML5` `CSS3` `IndexedDB` | **[Live Site ↗](https://marabu-chuvadi.page.gd)** · Bilingual (`தமிழ்` / `EN`) heritage digital library, multi-theme book reader & curation studio. |
 | **[personal-ai-assistant-backend](https://github.com/skakshay007/personal-ai-assistant-backend)** | `Python 3.12` `FastAPI` `pgvector` `Docker` | Async SQLAlchemy 2.0 & PostgreSQL 16 vector-ready API foundation with Alembic migrations, JWT refresh tokens & Nginx. |
